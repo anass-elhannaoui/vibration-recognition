@@ -400,13 +400,4 @@ WARNING | Bad NDJSON line skipped: {...}
 
 Academic project - ENSAO 2025
 
----
 
-## 👤 Contact
-
-**Anass El Hannaoui**  
-Student, ENSAO - 5th Year  
-Data Science & Cloud Computing Engineering
-
-For questions or collaboration: [Your Email/GitHub]
-# vibration-recognition git init git commit -m first commit git branch -M main git remote add origin https://github.com/anass-elhannaoui/vibration-recognition.git git push -u origin main
