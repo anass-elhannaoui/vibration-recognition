@@ -1,0 +1,36 @@
+# Firebase credentials
+serviceAccountKey.json
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# Data files
+*.ndjson
+!sensor_stream.ndjson.sample
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Edge Impulse
+edge-impulse-standalone/
+*.ei
+
+dist/
+build/
+*.egg-info/
